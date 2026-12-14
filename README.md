@@ -7,8 +7,7 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&pause=1500&color=7B9BD1&center=true&vCenter=true&width=650&lines=IT+%26+Cybersecurity;Detection+Engineering+%7C+SIEM;Automation+%7C+Endpoint+Security)
 
 ![Security+](https://img.shields.io/badge/CompTIA-Security%2B-A63D4A?style=for-the-badge)
-![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity-3E5C8A?style=for-the-badge)
-![Deans List](https://img.shields.io/badge/Dean%27s_List-2024--2026-A63D4A?style=for-the-badge)
+![Deans List](https://img.shields.io/badge/Dean%27s_List-2024--2026-3E5C8A?style=for-the-badge)
 
 </div>
 
