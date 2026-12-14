@@ -22,9 +22,9 @@ $ cat about.txt
 Name       : Ismail Ibrahim
 Education  : B.Sc. Computer Science (Hons), Toronto Metropolitan University
 Graduating : October 2027
-Focus      : IT Operations · Cybersecurity · Automation
+Focus      : Cybersecurity · IT Operations · Automation
 Now        : IT Intern @ Avaton · Building a Honeypot-SIEM pipeline
-Location   : Oakville, Ontario
+Location   : Toronto, Ontario
 ```
 
 ---
