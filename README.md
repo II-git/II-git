@@ -41,7 +41,7 @@ Curated computer-vision datasets that improved a YOLOv8 surveillance model's thr
 
 ---
 
-## `// projects`
+## `// projects (pinned below)`
 
 **Honeypot-SIEM Pipeline**
 Cowrie honeypot feeding Wazuh, with custom detection rules mapped to MITRE ATT&CK.
